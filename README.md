@@ -30,6 +30,34 @@ Version 0.2.1 · 5 MB installer · [What's new](https://github.com/Supergoldfish
 
 **Keep it private.** Recordings and exports stay on your PC. Once installed, Snapdeck works offline.
 
+### Preview of 0.3.0 · Annotate a screenshot or a single frame
+
+The screenshots below show the upcoming editor. The current download is 0.2.1.
+
+Choose **Annotate** beside Screenshot, or pause a recording and choose **Annotate frame**. Point to a control with an arrow, draw a revision cloud around it, or add a thought bubble with a movable pointer. The recording stays unchanged.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/editor-dark.webp">
+  <img src="images/editor-light.webp" alt="Snapdeck editor showing a revision cloud around Area, a thought bubble, an arrow and a highlighted setting" width="820">
+</picture>
+
+Use the pen, highlighter, text tool or shapes. **Pick pixel** samples a color from the image. You can move, resize, recolor or delete each mark, and undo or redo changes until you close the editor.
+
+#### Crop before sharing
+
+Drag the handles or enter exact pixel dimensions. **Reset** brings back the full image and any marks outside the crop. Copy the result or save it as PNG, JPEG or WebP. Saved images combine the marks and the picture into one image.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/snapshot-crop-dark.webp">
+  <img src="images/snapshot-crop-light.webp" alt="Crop handles and pixel controls around the annotated part of a screenshot" width="640">
+</picture>
+
+#### Keep Quick snip fast
+
+**Ctrl+Shift+F8** still copies immediately by default. In **Settings → Screenshots**, choose separately how regular screenshots and Quick snip work. Either can open the editor or show a five-second preview.
+
+In preview mode, clipboard copies contain the original image immediately. Click the preview to edit before saving. Choose **Open editor** if you want to crop before anything goes on the clipboard.
+
 ### Crop after you record
 
 Draw a crop over the recording and it applies to every frame, video and copy. Reset it any time; the original stays intact.
