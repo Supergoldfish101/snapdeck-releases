@@ -4,7 +4,7 @@
 
 Take a screenshot, record a screen, window or region, and save the exact frames you want. Snapdeck runs on **Windows 11 x64** and keeps your recordings on your PC.
 
-**[Download Snapdeck 0.2.0](https://github.com/Supergoldfish101/snapdeck-releases/releases/download/v0.2.0/Snapdeck-Setup-0.2.0-x64.exe)** · [Releases and checksums](https://github.com/Supergoldfish101/snapdeck-releases/releases) · [Quick guide](Quick%20guide.txt)
+**[Download Snapdeck 0.2.1](https://github.com/Supergoldfish101/snapdeck-releases/releases/download/v0.2.1/Snapdeck-Setup-0.2.1-x64.exe)** · [Releases and checksums](https://github.com/Supergoldfish101/snapdeck-releases/releases) · [Quick guide](Quick%20guide.txt)
 
 ## Install or update
 
@@ -13,7 +13,7 @@ Close Snapdeck and run the setup file. It installs for the current Windows user 
 The installer is unsigned. Windows may show an unknown publisher warning. To check the file, run the following command in PowerShell in your download folder and compare the result with the SHA-256 file attached to the same release.
 
 ```powershell
-Get-FileHash .\Snapdeck-Setup-0.2.0-x64.exe -Algorithm SHA256
+Get-FileHash .\Snapdeck-Setup-0.2.1-x64.exe -Algorithm SHA256
 ```
 
 ## Appearance
@@ -26,6 +26,8 @@ In **Settings**, choose whether Snapdeck starts with Windows, starts minimized t
 
 Use the double arrows in the upper-right corner to collapse the app or expand the widget. The blue pin keeps the widget above other windows. Click it again to unpin. **Hide** sends Snapdeck to the tray.
 
+The minibar starts at the top center. Drag the grip or title toward a screen edge and release to dock at a corner or edge midpoint. Release farther from the edges to leave it wherever you like. Snapdeck remembers the minibar and main window positions independently, including when they live on different displays. You can also right-click the tray icon and choose **Toggle widget**.
+
 ## Capture
 
 - **Ctrl+Shift+F8** copies a dragged area to the clipboard. For other targets or to save a file, choose **Screenshot** in the app.
@@ -36,7 +38,7 @@ Use the double arrows in the upper-right corner to collapse the app or expand th
 
 ## Pointer effects
 
-Choose **Capture → Video → Pointer effects** to preview a ring around the Windows pointer. Pick from five colors, three sizes and four trail settings. Left and right clicks point the ring toward the pressed side. The middle button turns it into a diamond. Scrolling adds a directional arrow.
+Choose **Capture → Recording → Pointer effects** to preview a ring around the Windows pointer. Pick from five colors, three sizes and four trail settings. Left and right clicks point the ring toward the pressed side. The middle button turns it into a diamond. Scrolling adds a directional arrow.
 
 The effect appears in recordings and frames exported from them. Standalone screenshots omit the pointer. Effects are optional and can lower the frame rate at high resolutions.
 

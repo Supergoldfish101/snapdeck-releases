@@ -1,4 +1,4 @@
-Snapdeck 0.2.0    /    Windows 11 x64
+Snapdeck 0.2.1    /    Windows 11 x64
 
 APPEARANCE AND SOURCE
 Choose Porcelain or Graphite under Settings > Appearance. In Capture,
@@ -35,7 +35,7 @@ The microphone has its own selector. Both switches start off.
 The two inputs are mixed into one stereo track for playback and export.
 
 POINTER EFFECTS
-Open Capture > Video > Pointer effects and select Highlight the Windows
+Open Capture > Recording > Pointer effects and select Highlight the Windows
 pointer. Preview a ring color, size and trail length. The Windows cursor
 remains visible. A click points the ring left or right. Middle click
 makes a diamond. The wheel adds an up or down arrow. Click Done.
@@ -45,6 +45,15 @@ plain cursor, turn off highlighting. Clear Include pointer to hide both.
 Effects can reduce the frame rate, especially on large displays.
 
 WIDGET
+The minibar starts at the top center of the main window's display.
+Drag its grip or title and release near an edge to snap to a corner
+or the midpoint of that edge. Release away from the edges for free
+placement. You can move it to a different monitor.
+
+Snapdeck remembers the main window and minibar separately, even after
+a restart. Changing the capture area leaves the minibar in place.
+Right-click the tray icon and choose Toggle widget to switch views.
+
 Use the down arrows at the top right to switch to the widget, or the up
 arrows to expand it. Drag the grip or title to move it. The blue pin
 keeps it above other windows. Click the pin to toggle it. Snapdeck
@@ -55,7 +64,7 @@ Ctrl+Shift+F8 skips the widget and copies a screenshot immediately.
 
 While recording, use Pause, Resume, Mark or Stop. New area asks to keep
 the current recording in Sessions before starting a new selection.
-Hide sends Snapdeck to the system tray. Click the tray icon to restore them or
+Hide sends Snapdeck to the system tray. Click the tray icon to restore it or
 right-click for actions.
 
 Ctrl+Shift+R       Show capture controls
