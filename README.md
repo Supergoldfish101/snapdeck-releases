@@ -4,11 +4,11 @@
 
 # Snapdeck
 
-**Record your screen, step through it frame by frame, and save the exact ones you want.**
+**Record your screen, find the exact frame you want and annotate it or any screenshot.**
 
-<a href="https://github.com/Supergoldfish101/snapdeck-releases/releases/download/v0.2.1/Snapdeck-Setup-0.2.1-x64.exe"><img src="images/download.svg" alt="Download Snapdeck for Windows 11" width="280"></a>
+<a href="https://github.com/Supergoldfish101/snapdeck-releases/releases/download/v0.3.0/Snapdeck-Setup-0.3.0-x64.exe"><img src="images/download.svg" alt="Download Snapdeck for Windows 11" width="280"></a>
 
-Version 0.2.1 · 5 MB installer · [What's new](https://github.com/Supergoldfish101/snapdeck-releases/releases/latest) · [Quick guide](Quick%20guide.txt)
+Version 0.3.0 · 5.2 MB installer · [What's new](https://github.com/Supergoldfish101/snapdeck-releases/releases/latest) · [Quick guide](Quick%20guide.txt)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/step-dark.webp">
@@ -20,7 +20,7 @@ Version 0.2.1 · 5 MB installer · [What's new](https://github.com/Supergoldfish
 </div>
 
 > [!NOTE]
-> **Windows may warn you about the installer** because it isn't signed with a paid certificate. If you see "Windows protected your PC", choose **More info → Run anyway**. You can [check the download](#check-the-download) first.
+> **The installer is unsigned.** Windows may show an unknown publisher warning. [Check the download](#check-the-download) against the release checksum before running it.
 
 ## What it does
 
@@ -30,9 +30,7 @@ Version 0.2.1 · 5 MB installer · [What's new](https://github.com/Supergoldfish
 
 **Keep it private.** Recordings and exports stay on your PC. Once installed, Snapdeck works offline.
 
-### Preview of 0.3.0 · Annotate a screenshot or a single frame
-
-The screenshots below show the upcoming editor. The current download is 0.2.1.
+### Annotate a screenshot or a single frame
 
 Choose **Annotate** beside Screenshot, or pause a recording and choose **Annotate frame**. Point to a control with an arrow, draw a revision cloud around it, or add a thought bubble with a movable pointer. The recording stays unchanged.
 
@@ -93,12 +91,12 @@ Choose a display by where it sits on your desk. When you need the room, collapse
 
 | Anywhere | | While reviewing | |
 | --- | --- | --- | --- |
-| Copy a dragged area | <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>F8</kbd> | Step one frame | <kbd>←</kbd> <kbd>→</kbd> |
+| Quick snip (copy by default) | <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>F8</kbd> | Step one frame | <kbd>←</kbd> <kbd>→</kbd> |
 | Start or stop recording | <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>F9</kbd> | Play or pause | <kbd>Space</kbd> |
 | Pause or resume | <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>F10</kbd> | Mark a frame | <kbd>M</kbd> |
 | Add a bookmark | <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>F11</kbd> | Set trim start or end | <kbd>I</kbd> <kbd>O</kbd> |
 
-You can change the "anywhere" shortcuts in Settings.
+You can change the global shortcuts in Settings. In the editor, use **Ctrl+Z** and **Ctrl+Y** to undo and redo, **Delete** to remove the selected mark, and **Ctrl+C** or **Ctrl+S** to copy or save the image after typing.
 
 ## Save as
 
@@ -121,7 +119,7 @@ Snapdeck needs **Windows 11 x64**.
 Every release includes a `.sha256` file. Run this in PowerShell in your download folder and compare the result with that file:
 
 ```powershell
-Get-FileHash .\Snapdeck-Setup-0.2.1-x64.exe -Algorithm SHA256
+Get-FileHash .\Snapdeck-Setup-0.3.0-x64.exe -Algorithm SHA256
 ```
 
 ### Uninstall

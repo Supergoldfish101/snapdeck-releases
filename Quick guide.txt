@@ -1,4 +1,4 @@
-Snapdeck 0.2.1    /    Windows 11 x64
+Snapdeck 0.3.0    /    Windows 11 x64
 
 APPEARANCE AND SOURCE
 Choose Porcelain or Graphite under Settings > Appearance. In Capture,
@@ -16,11 +16,54 @@ show the widget. Opening Snapdeck again restores the running copy.
 
 QUICK SCREENSHOT
 Press Ctrl+Shift+F8 while Snapdeck is open. Drag on one monitor and release
-to copy the area. Press Esc or right-click to cancel.
+to copy the area by default. Press Esc or right-click to cancel.
 
 For an entire screen or window, select it under Capture. Pick Copy to
-clipboard, Save to file or Copy and save beside Screenshot, then press
-Screenshot. Single screenshots leave out the mouse pointer.
+clipboard, Save to file, Copy and save or Annotate beside Screenshot.
+Click Screenshot in Capture or on the widget. Screenshots omit the pointer.
+
+SCREENSHOT SETTINGS
+Choose how Screenshot and Quick snip work independently under Settings >
+Screenshots. Quick snip applies to the shortcut and the tray command.
+Open editor waits for you to copy or save. Show preview gives you five
+seconds to click the thumbnail and edit. Dismiss it or let it expire to
+continue with your selected destination.
+
+Copy and Quick snip put the original on the clipboard immediately in
+preview mode. Save waits until the preview closes before opening Save As.
+Copy and save combines both. If you click the preview, choose Copy in the
+editor to replace the original clipboard image. Choose Save as to write
+the edited file. Use Open editor if you want to crop before copying.
+
+ANNOTATE
+Choose Annotate beside Screenshot or click Annotate frame in Review.
+A frame opens at full resolution with the current recording crop applied.
+Edits affect only this image. The video and other frames stay unchanged.
+
+Choose a tool above the image. Drag to draw with the pen or highlighter,
+point with an arrow, draw a line, or outline a rectangle, ellipse or
+revision cloud. Hold Shift for a square or circle. Click or drag with
+Text or Thought bubble, then type in the panel on the right. Select the
+bubble and drag its extra handle to reposition the trail of dots.
+
+Use Select to move a mark, drag a handle to resize, or adjust its color,
+stroke, fill or opacity in the side panel. Choose a swatch, open the
+color picker, enter HEX or RGB, or click Pick pixel and click the original
+image. Recent colors stay available until you close the editor.
+
+Crop uses the same drag handles and pixel fields as recording review.
+Apply the crop before copying or saving. To restore the full image, choose
+Crop, Reset and Apply crop. Marks outside the crop reappear.
+
+Ctrl+Z / Ctrl+Y    Undo / redo
+Delete             Remove selected mark
+Esc                Cancel crop or return to Select
+Ctrl+C / Ctrl+S    Copy image / save as (when not editing a field)
+
+Copy and Save as keep the editor open. PNG, JPEG and WebP exports combine
+the image and marks. Closing the editor ends the session and clears edit
+history. Snapdeck asks before discarding changes you have not copied or
+saved.
 
 RECORD
 Choose Screen, Window or Area. A dragged area stays within the monitor
@@ -60,7 +103,7 @@ keeps it above other windows. Click the pin to toggle it. Snapdeck
 remembers this setting. You can also collapse review without losing edits.
 Choosing Area opens the widget automatically. Record, take a screenshot,
 or use New area to select again.
-Ctrl+Shift+F8 skips the widget and copies a screenshot immediately.
+Ctrl+Shift+F8 skips the widget and uses the Quick snip setting.
 
 While recording, use Pause, Resume, Mark or Stop. New area asks to keep
 the current recording in Sessions before starting a new selection.
@@ -68,7 +111,7 @@ Hide sends Snapdeck to the system tray. Click the tray icon to restore it or
 right-click for actions.
 
 Ctrl+Shift+R       Show capture controls
-Ctrl+Shift+F8      Drag and copy a screenshot
+Ctrl+Shift+F8      Quick snip (copy by default)
 Ctrl+Shift+F9      Start or stop
 Ctrl+Shift+F10     Pause or resume
 Ctrl+Shift+F11     Add a bookmark
