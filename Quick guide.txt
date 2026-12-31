@@ -1,0 +1,78 @@
+Snapdeck 0.1.0    /    Windows 11 x64
+
+QUICK SCREENSHOT
+Press Ctrl+Shift+F8 while Snapdeck is open. Drag on one monitor and release
+to copy the area. Press Esc or right-click to cancel.
+
+For an entire screen or window, select it under Capture. Pick Copy to
+clipboard, Save to file or Copy and save beside Screenshot, then press
+Screenshot. Single screenshots leave out the mouse pointer.
+
+RECORD
+Choose Screen, Window or Area. A dragged area stays within the monitor
+where you begin dragging. Keep a selected window open and restored.
+Choose a quality and frame rate. Choose Lossless and export PNG or MKV
+for exact captured pixels. Higher rates and lossless capture need more
+processing power and disk space. Windows may restrict protected content.
+Capture uses 8-bit color. HDR may look different.
+
+System audio includes all apps playing on the default output device.
+The microphone has its own selector. Both switches start off.
+The two inputs are mixed into one stereo track for playback and export.
+
+Choosing Area opens a floating widget above other windows. Drag its
+background to move it. Record or take a screenshot, use New area to
+select again, or choose Full window to return to the main controls.
+Ctrl+Shift+F8 skips the widget and copies a screenshot immediately.
+
+While recording, use Pause, Resume, Mark or Stop. New area asks to keep
+the current recording in Sessions before starting a new selection.
+Hide minimizes the controls. Click the tray icon to restore them or
+right-click for actions.
+
+Ctrl+Shift+R       Show capture controls
+Ctrl+Shift+F8      Drag and copy a screenshot
+Ctrl+Shift+F9      Start or stop
+Ctrl+Shift+F10     Pause or resume
+Ctrl+Shift+F11     Add a bookmark
+
+Change the global shortcuts or the session folder in Settings.
+If another program uses the same shortcut, choose a different one.
+
+REVIEW
+Click the filmstrip to seek or click a bookmark to jump to it.
+The preview fits the window. Stills retain the selected pixel dimensions.
+
+Space              Play or pause
+Left / Right       Step one frame
+M                  Mark or unmark the current frame
+Ctrl+C             Copy the current frame
+Ctrl+S             Save the current frame
+I / O              Set the first / last frame to include
+
+CROP
+Select Crop above the preview. Draw a rectangle, drag an edge to resize,
+move the selection or enter exact pixel values. Click Apply crop or press
+Enter. Esc cancels. Edit crop adjusts it and Reset crop returns to the full
+frame. Cropping applies to the entire recording, including stills and
+clipboard copies. It leaves the original recording intact.
+
+EXPORT
+Use Export marked to save the selected images to one folder. Choose PNG,
+JPEG or WebP. Click a marked thumbnail to review it. Trim points apply
+only to video. Choose Save video to export MP4, lossless MKV or a silent
+GIF. MP4 and JPEG use compression. A PNG preserves the captured frame,
+including any compression already present in the original recording.
+MP4 adds padding at the right or bottom if a dimension is odd.
+
+SESSIONS
+Click Close session and choose Keep session to return later or Discard
+to remove the working files. Exports remain saved. Open Sessions to revisit
+a recording or recover usable sections after an interruption. The last
+unfinished section may be lost. Keep free space for both recording and export.
+
+By default, working files are under %LOCALAPPDATA%\Snapdeck\Sessions.
+Close Snapdeck and run the installer again to update in place. Setup
+requires internet to fetch and verify media tools. Recording works offline.
+To remove Snapdeck, open Windows Settings > Apps > Installed apps and
+choose Uninstall. Sessions, preferences and exports stay on your computer.
