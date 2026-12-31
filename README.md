@@ -4,7 +4,7 @@
 
 Take a screenshot, record a screen, window or region, and save the exact frames you want. Snapdeck runs on **Windows 11 x64** and keeps your recordings on your PC.
 
-**[Download Snapdeck 0.1.0](https://github.com/Supergoldfish101/snapdeck-releases/releases/download/v0.1.0/Snapdeck-Setup-0.1.0-x64.exe)** · [Releases and checksums](https://github.com/Supergoldfish101/snapdeck-releases/releases) · [Quick guide](Quick%20guide.txt)
+**[Download Snapdeck 0.2.0](https://github.com/Supergoldfish101/snapdeck-releases/releases/download/v0.2.0/Snapdeck-Setup-0.2.0-x64.exe)** · [Releases and checksums](https://github.com/Supergoldfish101/snapdeck-releases/releases) · [Quick guide](Quick%20guide.txt)
 
 ## Install or update
 
@@ -13,16 +13,32 @@ Close Snapdeck and run the setup file. It installs for the current Windows user 
 The installer is unsigned. Windows may show an unknown publisher warning. To check the file, run the following command in PowerShell in your download folder and compare the result with the SHA-256 file attached to the same release.
 
 ```powershell
-Get-FileHash .\Snapdeck-Setup-0.1.0-x64.exe -Algorithm SHA256
+Get-FileHash .\Snapdeck-Setup-0.2.0-x64.exe -Algorithm SHA256
 ```
+
+## Appearance
+
+Choose **Porcelain** or **Graphite** in Settings. The numbered display diagram in Capture lets you select a screen by its position on your desk.
+
+## Startup and widget
+
+In **Settings**, choose whether Snapdeck starts with Windows, starts minimized to the system tray, or opens in widget mode. These options are independent. With both tray and widget mode enabled, clicking the tray icon opens the widget.
+
+Use the double arrows in the upper-right corner to collapse the app or expand the widget. The blue pin keeps the widget above other windows. Click it again to unpin. **Hide** sends Snapdeck to the tray.
 
 ## Capture
 
 - **Ctrl+Shift+F8** copies a dragged area to the clipboard. For other targets or to save a file, choose **Screenshot** in the app.
-- **Area** opens a floating widget for recording, screenshots and choosing a new area. Choose **Full window** for the main controls.
+- **Area** opens a floating widget for recording, screenshots and choosing a new area.
 - **Ctrl+Shift+F9** starts or stops a recording. **Ctrl+Shift+F10** pauses or resumes. **Ctrl+Shift+F11** adds a bookmark.
 - Choose Standard, High quality or Lossless at 15, 30, 60 or 120 fps. Actual performance depends on the display, GPU and storage. Static or slow sources can produce repeated frames.
 - System sound and microphone are optional. When both are on they share one stereo track.
+
+## Pointer effects
+
+Choose **Capture → Video → Pointer effects** to preview a ring around the Windows pointer. Pick from five colors, three sizes and four trail settings. Left and right clicks point the ring toward the pressed side. The middle button turns it into a diamond. Scrolling adds a directional arrow.
+
+The effect appears in recordings and frames exported from them. Standalone screenshots omit the pointer. Effects are optional and can lower the frame rate at high resolutions.
 
 ## Review
 
